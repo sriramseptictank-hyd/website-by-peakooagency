@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sriramseptictankservices.in/sitemap.xml
+Sitemap: https://sriram-website-by-peakooagency.vercel.app/sitemap.xml
