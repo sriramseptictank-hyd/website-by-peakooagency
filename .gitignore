@@ -1,0 +1,12 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+
+# Raw unreferenced media duplicates (active copies are in assets/)
+IMG_*.PNG
+WhatsApp Image *.jpeg
+work image 1.jpeg
+web logo.png
