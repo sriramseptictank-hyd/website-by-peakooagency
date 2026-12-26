@@ -2082,20 +2082,26 @@ button, input, select, textarea {
 
 @media (max-width: 768px) {
   .site-header {
-    padding: 10px 12px;
+    padding: 14px 20px;
   }
   .site-header.scrolled {
-    padding: 8px 12px;
+    padding: 10px 16px;
   }
   .header-pill-bar {
-    padding: 8px 12px;
+    padding: 0;
     position: relative;
   }
+  .site-header.scrolled .header-pill-bar {
+    padding: 6px 12px;
+  }
+  .brand-logo {
+    padding: 4px 12px;
+  }
   .brand-logo img {
-    height: 44px;
+    height: 34px;
   }
   .site-header.scrolled .brand-logo img {
-    height: 40px;
+    height: 34px;
   }
   .page-hero-pipes {
     opacity: 0.25;
